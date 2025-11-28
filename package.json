@@ -1,0 +1,27 @@
+{
+  "name": "outline-meilisearch-plugin",
+  "version": "1.0.0",
+  "description": "Natural language search plugin for Outline using Meilisearch",
+  "main": "server/index.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/outline-meilisearch-plugin.git"
+  },
+  "keywords": [
+    "outline",
+    "meilisearch",
+    "search",
+    "plugin",
+    "nlp",
+    "semantic-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "meilisearch": "^0.38.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

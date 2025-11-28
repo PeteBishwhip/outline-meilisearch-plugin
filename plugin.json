@@ -1,0 +1,6 @@
+{
+  "id": "meilisearch",
+  "name": "Meilisearch",
+  "priority": 0,
+  "description": "Adds natural language search capabilities using Meilisearch."
+}
